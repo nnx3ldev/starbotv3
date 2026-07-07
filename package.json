@@ -1,0 +1,22 @@
+{
+  "name": "star-bot",
+  "version": "1.0.0",
+  "description": "Bot de gestión para servidores de Discord",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "discord.js": "14.16.3",
+    "pino": "9.14.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "typescript": "5.9.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
